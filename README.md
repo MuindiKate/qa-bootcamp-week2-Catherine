@@ -26,8 +26,8 @@ Optional: `cp .env.example .env` if you need to change the site or API address. 
 - Run one file: `npx playwright test tests/capstone/c4-add-to-cart.spec.ts`
 - Watch the browser: `npx playwright test --headed`
 - Record a trace: `npx playwright test --trace on`
-- Open the report: `npx playwright show-report`
-- Flakiness drill: `npx playwright test tests/drill --repeat-each=20`
+- Open the report: `npx playwright show-report`- Flakiness drill, fixed version: `npx playwright test tests/drill --repeat-each=20`
+- Flakiness drill, original flaky version: `RUN_UNFIXED=1 npx playwright test tests/drill --repeat-each=20`
 
 ## Cucumber
 
